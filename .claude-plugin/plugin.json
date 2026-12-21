@@ -1,5 +1,1 @@
-{
-  "name": "test-helper",
-  "version": "1.0.0",
-  "description": "A sample plugin for testing Claude plugin submission"
-}
+{"name": "plugin-submission-sandbox", "version": "1.0.0", "description": "A sample plugin for evaluating the Claude plugin submission and publishing experience", "author": {"name": "Namrata Khubchandani"}}
