@@ -1,1 +1,20 @@
-{"name": "plugin-submission-sandbox", "displayName": "Plugin Submission Sandbox", "version": "1.0.0", "description": "A sample plugin for evaluating the Claude plugin submission and publishing experience", "author": {"name": "Namrata Khubchandani"}, "icon": ".claude-plugin/icon.png", "keywords": ["testing", "sample", "plugin-submission"], "homepage": "https://github.com/namkh05/claude-plugin-submission-test1", "repository": "https://github.com/namkh05/claude-plugin-submission-test1", "documentationUrl": "https://github.com/namkh05/claude-plugin-submission-test1#readme", "supportUrl": "https://github.com/namkh05/claude-plugin-submission-test1/issues"}
+{
+  "name": "canva-mcp-plugin",
+  "displayName": "Canva MCP Plugin",
+  "version": "1.1.0",
+  "description": "A test plugin connecting Claude to Canva through an MCP server to evaluate connector creation, authentication, and marketplace submission.",
+  "author": {
+    "name": "Namrata Khubchandani"
+  },
+  "icon": ".claude-plugin/icon.png",
+  "keywords": [
+    "canva",
+    "mcp",
+    "connector",
+    "plugin"
+  ],
+  "homepage": "https://github.com/namkh05/claude-plugin-submission-test1",
+  "repository": "https://github.com/namkh05/claude-plugin-submission-test1",
+  "documentationUrl": "https://github.com/namkh05/claude-plugin-submission-test1#readme",
+  "supportUrl": "https://github.com/namkh05/claude-plugin-submission-test1/issues"
+}
